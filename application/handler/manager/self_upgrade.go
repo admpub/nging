@@ -62,6 +62,10 @@ func selfUpgrade(ctx echo.Context) error {
 		if ctx.IsPost() {
 			return selfUpgradeUpload(ctx)
 		}
+		ctx.Set(`os`, config.Version.BuildOS)
+		ctx.Set(`arch`, config.Version.BuildArch)
+		ctx.Set(`version`, license.Version())
+		ctx.Set(`package`, license.Package())
 		return ctx.Render(`manager/upgrade`, nil)
 	}
 	data := ctx.Data()

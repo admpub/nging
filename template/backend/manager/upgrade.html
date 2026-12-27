@@ -16,6 +16,12 @@
                 <form class="form-horizontal group-border-dashed" method="POST" action="" enctype="multipart/form-data">
                     <input type="hidden" name="upload" value="1">
                     <div class="form-group">
+                        <label class="col-sm-2 control-label">{{"系统/架构"|$.T}}</label>
+                        <div class="col-sm-8">
+                            <div class="form-control-static">{{$.Stored.os}}/{{$.Stored.arch}}</div>
+                        </div>
+                    </div>
+                    <div class="form-group">
                         <label class="col-sm-2 control-label">{{"升级文件"|$.T}}</label>
                         <div class="col-sm-8">
                             <input type="file" name="file" id="upgradefile" />
