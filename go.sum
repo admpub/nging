@@ -937,8 +937,8 @@ github.com/coscms/session-sqlstore v0.0.2 h1:4c6wwz8dCqH57W8YWdMApKKF4IPYMLhu/fn
 github.com/coscms/session-sqlstore v0.0.2/go.mod h1:Rob5QYFEzuToOZWu9On7sKg64iErlLb+RumLhtmVBbU=
 github.com/coscms/webauthn v0.3.3 h1:DsxP6iHLQU83UmqPnBi91RT6DyW8EzweH0DEY0EnX4Y=
 github.com/coscms/webauthn v0.3.3/go.mod h1:QptOjo5UX9XonwDkCvklHm6sT5WJdAt2Osp4wKNBGcc=
-github.com/coscms/webcore v0.13.3-0.20261227103310-c928458ada71 h1:BPxznD+cKf2hPc1hiyzPu8RuayB4XQVNV9NfEWfu6Sk=
-github.com/coscms/webcore v0.13.3-0.20261227103310-c928458ada71/go.mod h1:fvQx5EyP7WEu/htmE0axmcEbxU7lyINuu/b0BLY1JGs=
+github.com/coscms/webcore v0.13.3-0.20261227105823-684d7ee3235c h1:nWnaZ03zwD10ZoVps+nBTAgvLE9AMhrP7H7I7mqE048=
+github.com/coscms/webcore v0.13.3-0.20261227105823-684d7ee3235c/go.mod h1:fvQx5EyP7WEu/htmE0axmcEbxU7lyINuu/b0BLY1JGs=
 github.com/cpu/goacmedns v0.1.1/go.mod h1:MuaouqEhPAHxsbqjgnck5zeghuwBP1dLnPoobeGqugQ=
 github.com/cpuguy83/go-md2man/v2 v2.0.0-20190314233015-f79a8a8ca69d/go.mod h1:maD7wRr/U5Z6m/iR4s+kqSMx2CaBsrgA7czyZG/E6dU=
 github.com/cpuguy83/go-md2man/v2 v2.0.0/go.mod h1:maD7wRr/U5Z6m/iR4s+kqSMx2CaBsrgA7czyZG/E6dU=
